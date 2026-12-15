@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 小小探險家｜國小全能探索夏令營</title>
+    <!-- 引入 Google Fonts 思源黑體與圓體風格 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- 引入 Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    },
+                    colors: {
+                        camp: {
+                            yellow: '#FFB703',
+                            orange: '#FB8500',
+                            blue: '#219EBC',
+                            dark: '#023047',
+                            light: '#8ECAE6',
+                            cream: '#FFFDF7'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-camp-cream text-slate-800 font-sans antialiased">
+
+    <!-- 1. 頂部導覽列 -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-2">
+                    <span class="text-2xl">🏕️</span>
+                    <span class="font-black text-xl text-camp-dark tracking-tight">小小探險家夏令營</span>
+                </a>
+
+                <!-- 桌面版選單 -->
+                <nav class="hidden md:flex items-center space-x-8 font-medium text-slate-600">
+                    <a href="#features" class="hover:text-camp-orange transition">營隊亮點</a>
+                    <a href="#schedule" class="hover:text-camp-orange transition">五日課表</a>
+                    <a href="#teachers" class="hover:text-camp-orange transition">師資陣容</a>
+                    <a href="#pricing" class="hover:text-camp-orange transition">費用方案</a>
+                    <a href="#register" class="bg-camp-orange text-white px-5 py-2 rounded-full font-bold hover:bg-orange-600 transition shadow-md">
+                        立即報名
+                    </a>
+                </nav>
+
+                <!-- 手機版選單按鈕 -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- 手機版下拉選單 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-2 shadow-lg">
+            <a href="#features" class="block py-2 text-slate-700 font-medium hover:text-camp-orange">營隊亮點</a>
+            <a href="#schedule" class="block py-2 text-slate-700 font-medium hover:text-camp-orange">五日課表</a>
+            <a href="#teachers" class="block py-2 text-slate-700 font-medium hover:text-camp-orange">師資陣容</a>
+            <a href="#pricing" class="block py-2 text-slate-700 font-medium hover:text-camp-orange">費用方案</a>
+            <a href="#register" class="block text-center bg-camp-orange text-white py-2.5 rounded-lg font-bold mt-2">立即線上報名</a>
+        </div>
+    </header>
+
+    <!-- 2. 主視覺 (Hero Section) -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-sky-50 via-amber-50 to-orange-50 py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- 左側文案 -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-amber-100 text-amber-800 px-4 py-1.5 rounded-full text-sm font-bold mb-6">
+                        <span>☀️ 2026 暑假招生中</span>
+                        <span>•</span>
+                        <span>招收對象：升小一 ～ 升小六</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-camp-dark leading-tight mb-6">
+                        放下 3C 螢幕，<br>
+                        給孩子一個<span class="text-camp-orange underline decoration-camp-yellow decoration-8 underline-offset-4">動手探索</span>的熱血暑假！
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-600 mb-8 leading-relaxed">
+                        結合「STEAM 科學實驗 × 戶外定向越野 × 團隊溝通挑戰」，在 1:6 高師生比的安全陪伴下，培養孩子解決問題的勇氣與自信。
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#register" class="w-full sm:w-auto text-center bg-camp-orange hover:bg-orange-600 text-white text-lg font-bold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5">
+                            搶先預約早鳥名額 →
+                        </a>
+                        <a href="#schedule" class="w-full sm:w-auto text-center bg-white hover:bg-slate-50 text-camp-dark border-2 border-slate-200 text-lg font-bold px-8 py-4 rounded-full transition">
+                            查看五日課表
+                        </a>
+                    </div>
+                    <!-- 關鍵數據 -->
+                    <div class="mt-10 pt-8 border-t border-slate-200/80 grid grid-cols-3 gap-4 text-center lg:text-left">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-camp-blue">1 : 6</div>
+                            <div class="text-sm text-slate-500 font-medium">高規格師生照顧比</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-camp-blue">08:30-17:30</div>
+                            <div class="text-sm text-slate-500 font-medium">彈性接送超安心</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-camp-blue">300 萬</div>
+                            <div class="text-sm text-slate-500 font-medium">公共意外與醫療險</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右側主視覺圖卡 -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-8 border-white bg-amber-100 aspect-[4/3] lg:aspect-square">
+                        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=80" 
+                             alt="國小夏令營孩子開心探索" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <!-- 浮動小標籤 -->
+                    <div class="absolute -bottom-5 -left-4 sm:left-4 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 flex items-center space-x-3">
+                        <div class="bg-green-100 text-green-600 p-2.5 rounded-xl text-2xl">🍱</div>
+                        <div>
+                            <div class="font-bold text-camp-dark text-sm">營養師把關午餐與點心</div>
+                            <div class="text-xs text-slate-500">每日新鮮現做・提供素食選擇</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 營隊四大亮點 -->
+    <section id="features" class="py-16 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-camp-orange font-bold tracking-wider uppercase text-sm">WHY CHOOSE US</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-camp-dark mt-2 mb-4">為什麼家長都推薦小小探險家？</h2>
+                <p class="text-slate-600">我們不只是幫家長照顧孩子，更透過系統化的體驗式學習，讓孩子在玩樂中帶走受用一生的能力。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-sky-50/70 p-8 rounded-3xl border border-sky-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-camp-blue text-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm">🔬</div>
+                    <h3 class="text-xl font-bold text-camp-dark mb-3">STEAM 動手做科學</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">不背枯燥公式，親手製作水火箭、太陽能車與無毒史萊姆，在失敗與嘗試中理解科學原理。</p>
+                </div>
+
+                <div class="bg-amber-50/70 p-8 rounded-3xl border border-amber-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-camp-yellow text-camp-dark rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm">🧭</div>
+                    <h3 class="text-xl font-bold text-camp-dark mb-3">戶外自然定向越野</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">走進鄰近生態公園學習看指北針、辨識植物與團隊尋寶，鍛鍊體能並培養環境保護意識。</p>
+                </div>
+
+                <div class="bg-orange-50/70 p-8 rounded-3xl border border-orange-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-camp-orange text-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm">🤝</div>
+                    <h3 class="text-xl font-bold text-camp-dark mb-3">分齡分組團隊任務</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">依低、中、高年級分組，透過戲劇演練與小組闖關，學習傾聽他人意見與上台表達自信。</p>
+                </div>
+
+                <div class="bg-emerald-50/70 p-8 rounded-3xl border border-emerald-100 hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-emerald-500 text-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm">📸</div>
+                    <h3 class="text-xl font-bold text-camp-dark mb-3">每日 LINE 照片回報</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">專屬隊輔每日午休與放學前上傳孩子活動花絮與學習觀察紀錄，上班家長也能隨時掌握狀況。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 五日精彩課表 -->
+    <section id="schedule" class="py-16 md:py-24 bg-camp-cream">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-camp-blue font-bold tracking-wider uppercase text-sm">DAILY SCHEDULE</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-camp-dark mt-2 mb-4">五日豐富充實的營隊課表</h2>
+                <p class="text-slate-600">動靜交替的課程設計，讓孩子每天回家都有說不完的新鮮事！</p>
+            </div>
+
+            <!-- 課表響應式容器（手機版可左右滑動） -->
+            <div class="bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full min-w-[760px] text-left border-collapse">
+                        <thead>
+                            <tr class="bg-camp-dark text-white text-sm">
+                                <th class="py-4 px-5 font-bold w-32">時間</th>
+                                <th class="py-4 px-4 font-bold">Day 1 破冰啟航</th>
+                                <th class="py-4 px-4 font-bold">Day 2 科學實驗</th>
+                                <th class="py-4 px-4 font-bold">Day 3 自然探索</th>
+                                <th class="py-4 px-4 font-bold">Day 4 創意手作</th>
+                                <th class="py-4 px-4 font-bold">Day 5 成果發表</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-sm">
+                            <tr class="bg-slate-50/70">
+                                <td class="py-3.5 px-5 font-bold text-slate-600">08:30 - 09:00</td>
+                                <td colspan="5" class="py-3.5 px-4 text-center text-slate-500 font-medium">🌞 活力報到、晨間閱讀與桌遊暖身（彈性接送時段）</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-5 font-bold text-camp-blue">09:00 - 10:30</td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">相見歡與隊旗設計</span><span class="text-xs text-slate-500">團隊默契大考驗</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">空氣動力水火箭</span><span class="text-xs text-slate-500">流體力學原理實作</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">公園定向越野挑戰</span><span class="text-xs text-slate-500">地圖判讀與指北針</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">小小廚神創意料理</span><span class="text-xs text-slate-500">手作造型飯糰點心</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">全營大富翁闖關賽</span><span class="text-xs text-slate-500">五日知識總複習</span></td>
+                            </tr>
+                            <tr class="bg-amber-50/40">
+                                <td class="py-3 px-5 font-bold text-slate-600">10:30 - 10:50</td>
+                                <td colspan="5" class="py-3 px-4 text-center text-amber-800 font-medium">🍎 補充水分與活力小點心時間</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-5 font-bold text-camp-blue">10:50 - 12:00</td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">合作建塔挑戰賽</span><span class="text-xs text-slate-500">溝通與結構力訓練</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">戶外火箭發射競賽</span><span class="text-xs text-slate-500">測試角度與射程</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">生態觀察與葉拓畫</span><span class="text-xs text-slate-500">認識校園與公園植物</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">木工幾何積木燈</span><span class="text-xs text-slate-500">基礎電路與安全工具</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">成果展排練與佈置</span><span class="text-xs text-slate-500">練習上台自信表達</span></td>
+                            </tr>
+                            <tr class="bg-emerald-50/50">
+                                <td class="py-3.5 px-5 font-bold text-slate-600">12:00 - 13:30</td>
+                                <td colspan="5" class="py-3.5 px-4 text-center text-emerald-800 font-medium">🍱 營養午餐時光 & 午間靜心休息（冷氣教室午休）</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-5 font-bold text-camp-orange">13:30 - 15:30</td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">趣味邏輯桌遊課</span><span class="text-xs text-slate-500">策略思考與挫折容忍</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">魔法泡泡與史萊姆</span><span class="text-xs text-slate-500">高分子聚合物實驗</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">無痕山林環保任務</span><span class="text-xs text-slate-500">桌遊模擬資源分配</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">故事劇場與角色扮演</span><span class="text-xs text-slate-500">肢體開發與劇本創作</span></td>
+                                <td class="py-4 px-4"><span class="font-bold text-slate-800 block">探險家成果發表會</span><span class="text-xs text-slate-500">邀請家長同樂與頒獎</span></td>
+                            </tr>
+                            <tr class="bg-amber-50/40">
+                                <td class="py-3 px-5 font-bold text-slate-600">15:30 - 16:00</td>
+                                <td colspan="5" class="py-3 px-4 text-center text-amber-800 font-medium">🍪 下午茶點心 & 今日探險日誌撰寫</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3.5 px-5 font-bold text-slate-600">16:00 - 17:30</td>
+                                <td colspan="5" class="py-3.5 px-4 text-center text-slate-600 font-medium">🏠 心得分享、作品整理與家長接送時段（最晚至 17:30 不加收延托費）</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <p class="text-center text-xs text-slate-400 mt-3 md:hidden">← 左右滑動查看完整五日課表 →</p>
+        </div>
+    </section>
+
+    <!-- 5. 專業師資介紹 -->
+    <section id="teachers" class="py-16 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-camp-orange font-bold tracking-wider uppercase text-sm">OUR TEAM</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-camp-dark mt-2 mb-4">兼具專業與愛心的師資團隊</h2>
+                <p class="text-slate-600">所有講師與隊輔皆通過良民證審核、兒童急救訓練（CPR+AED）與 20 小時營隊帶隊培訓。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 師資 1 -->
+                <div class="bg-slate-50 rounded-3xl p-8 text-center border border-slate-100 hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" 
+                         alt="林佳穎老師" 
+                         class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-white shadow-md mb-5">
+                    <span class="inline-block bg-sky-100 text-camp-blue text-xs font-bold px-3 py-1 rounded-full mb-2">營隊總召 / 科學主講師</span>
+                    <h3 class="text-xl font-black text-camp-dark mb-1">林佳穎 老師（小穎老師）</h3>
+                    <p class="text-xs text-slate-400 mb-4">國立清華大學 教育與學習科技學系</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        擁有 8 年國小自然科學與 STEAM 課程教學經驗，擅長用生活化的比喻引發孩子的好奇心，讓每個孩子都敢發問、愛動手。
+                    </p>
+                </div>
+
+                <!-- 師資 2 -->
+                <div class="bg-slate-50 rounded-3xl p-8 text-center border border-slate-100 hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" 
+                         alt="陳冠宇老師" 
+                         class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-white shadow-md mb-5">
+                    <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full mb-2">戶外探索與體能教練</span>
+                    <h3 class="text-xl font-black text-camp-dark mb-1">陳冠宇 老師（阿宇教練）</h3>
+                    <p class="text-xs text-slate-400 mb-4">國立體育大學 休閒產業經營學系</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        具備定向越野 C 級教練證與紅十字會急救員證照，帶領過超過 50 場兒童戶外營隊，最懂得如何引導孩子在團隊中互助合作。
+                    </p>
+                </div>
+
+                <!-- 師資 3 -->
+                <div class="bg-slate-50 rounded-3xl p-8 text-center border border-slate-100 hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80" 
+                         alt="張芸甄老師" 
+                         class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-white shadow-md mb-5">
+                    <span class="inline-block bg-orange-100 text-camp-orange text-xs font-bold px-3 py-1 rounded-full mb-2">創意手作與表達講師</span>
+                    <h3 class="text-xl font-black text-camp-dark mb-1">張芸甄 老師（甄甄老師）</h3>
+                    <p class="text-xs text-slate-400 mb-4">臺北市立大學 視覺藝術學系</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        兒童繪本與美感教育講師，溫柔細膩且極具耐心，特別擅長陪伴害羞內向的孩子建立自信，在成果發表會上勇敢展現自己。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 梯次與費用方案 -->
+    <section id="pricing" class="py-16 md:py-24 bg-gradient-to-b from-sky-50 to-camp-cream">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-camp-blue font-bold tracking-wider uppercase text-sm">TUITION & PLANS</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-camp-dark mt-2 mb-4">梯次時間與報名優惠方案</h2>
+                <p class="text-slate-600">費用已包含五日午餐、上下午點心、所有實驗材料費、營隊 T 恤及保險，無任何額外隱藏費用。</p>
+            </div>
+
+            <!-- 梯次資訊條 -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-sky-100 mb-12 grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                <div class="p-3 rounded-xl bg-sky-50">
+                    <div class="text-xs font-bold text-camp-blue">第一梯次（熱烈報名中）</div>
+                    <div class="text-lg font-black text-camp-dark mt-1">2026/07/06 (一) ～ 07/10 (五)</div>
+                </div>
+                <div class="p-3 rounded-xl bg-sky-50">
+                    <div class="text-xs font-bold text-camp-blue">第二梯次（熱烈報名中）</div>
+                    <div class="text-lg font-black text-camp-dark mt-1">2026/07/20 (一) ～ 07/24 (五)</div>
+                </div>
+                <div class="p-3 rounded-xl bg-sky-50">
+                    <div class="text-xs font-bold text-camp-blue">第三梯次（最後名額）</div>
+                    <div class="text-lg font-black text-camp-dark mt-1">2026/08/03 (一) ～ 08/07 (五)</div>
+                </div>
+            </div>
+
+            <!-- 價格卡片 -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                <!-- 方案 1：標準原價 -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+                    <h3 class="text-xl font-bold text-slate-700 mb-2">單人標準方案</h3>
+                    <p class="text-sm text-slate-500 mb-6">2026/06/01 後一般報名</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-black text-camp-dark">NT$ 7,800</span>
+                        <span class="text-slate-500 text-sm"> / 5天</span>
+                    </div>
+                    <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> 完整五日全天課程</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> 每日午餐與雙點心</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> 全部實驗與手作材料</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> 營隊紀念排汗衫 1 件</li>
+                    </ul>
+                    <a href="#register" onclick="selectPlan('單人標準方案 ($7,800)')" class="block w-full text-center py-3 rounded-xl border-2 border-camp-dark text-camp-dark font-bold hover:bg-slate-50 transition">
+                        選擇此方案
+                    </a>
+                </div>
+
+                <!-- 方案 2：早鳥優惠（主推） -->
+                <div class="bg-white rounded-3xl p-8 border-4 border-camp-orange shadow-xl relative transform md:-translate-y-3">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-camp-orange text-white text-xs font-black px-4 py-1 rounded-full tracking-wider">
+                        🔥 限時 87 折最划算
+                    </div>
+                    <h3 class="text-xl font-bold text-camp-orange mb-2">早鳥個人優惠價</h3>
+                    <p class="text-sm text-slate-500 mb-6">2026/05/31 前完成報名繳費</p>
+                    <div class="mb-6">
+                        <span class="text-sm text-slate-400 line-through block">原價 NT$ 7,800</span>
+                        <span class="text-4xl font-black text-camp-dark">NT$ 6,800</span>
+                        <span class="text-slate-500 text-sm"> / 5天</span>
+                    </div>
+                    <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                        <li class="flex items-center"><span class="text-camp-orange mr-2">✓</span> <strong>現省 NT$ 1,000 元</strong></li>
+                        <li class="flex items-center"><span class="text-camp-orange mr-2">✓</span> 完整五日課程、餐食與材料</li>
+                        <li class="flex items-center"><span class="text-camp-orange mr-2">✓</span> 營隊紀念排汗衫 1 件</li>
+                        <li class="flex items-center"><span class="text-camp-orange mr-2">✓</span> 加贈探險家隨身水壺</li>
+                    </ul>
+                    <a href="#register" onclick="selectPlan('早鳥個人優惠價 ($6,800)')" class="block w-full text-center py-3.5 rounded-xl bg-camp-orange text-white font-bold hover:bg-orange-600 transition shadow-md">
+                        立即搶佔早鳥名額
+                    </a>
+                </div>
+
+                <!-- 方案 3：團報優惠 -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+                    <h3 class="text-xl font-bold text-camp-blue mb-2">好友團報雙人/三人行</h3>
+                    <p class="text-sm text-slate-500 mb-6">揪同學、兄弟姊妹一起參加</p>
+                    <div class="mb-6">
+                        <span class="text-sm text-slate-400 line-through block">原價 NT$ 7,800</span>
+                        <span class="text-4xl font-black text-camp-dark">NT$ 6,500</span>
+                        <span class="text-slate-500 text-sm"> / 每人</span>
+                    </div>
+                    <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> <strong>每人現省 NT$ 1,300 元</strong></li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> 可指定編入同一小隊</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> 完整五日課程、餐食與材料</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> 營隊紀念排汗衫 1 件</li>
+                    </ul>
+                    <a href="#register" onclick="selectPlan('好友團報優惠價 ($6,500/人)')" class="block w-full text-center py-3 rounded-xl bg-camp-blue text-white font-bold hover:bg-sky-700 transition">
+                        選擇團報方案
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. 線上報名表單 -->
+    <section id="register" class="py-16 md:py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-camp-cream rounded-3xl p-8 sm:p-12 shadow-xl border border-amber-100">
+                <div class="text-center mb-8">
+                    <span class="text-3xl">📝</span>
+                    <h2 class="text-3xl font-black text-camp-dark mt-2 mb-2">線上預約報名表單</h2>
+                    <p class="text-slate-600 text-sm">填寫資料後，行政老師將於 24 小時內透過 LINE 或電話與您聯繫確認名額與繳費資訊。</p>
+                </div>
+
+                <!-- 報名成功訊息（預設隱藏） -->
+                <div id="success-alert" class="hidden bg-emerald-50 border-2 border-emerald-400 text-emerald-900 p-6 rounded-2xl text-center mb-6">
+                    <div class="text-4xl mb-2">🎉</div>
+                    <h3 class="text-xl font-bold mb-1">已收到您的預約報名資料！</h3>
+                    <p class="text-sm text-emerald-700 mb-4">我們已為孩子保留名額，專屬客服人員將於今日內與您聯繫。</p>
+                    <button type="button" onclick="resetForm()" class="text-sm font-bold text-emerald-800 underline">再幫另一位孩子報名</button>
+                </div>
+
+                <form id="camp-form" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">孩子姓名 <span class="text-red-500">*</span></label>
+                            <input type="text" required placeholder="例如：王小明" 
+                                   class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-camp-orange focus:border-camp-orange outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">2026 暑假後升讀年級 <span class="text-red-500">*</span></label>
+                            <select required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-camp-orange focus:border-camp-orange outline-none transition">
+                                <option value="">請選擇年級</option>
+                                <option value="升小一">升小一</option>
+                                <option value="升小二">升小二</option>
+                                <option value="升小三">升小三</option>
+                                <option value="升小四">升小四</option>
+                                <option value="升小五">升小五</option>
+                                <option value="升小六">升小六</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">報名梯次 <span class="text-red-500">*</span></label>
+                            <select required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-camp-orange focus:border-camp-orange outline-none transition">
+                                <option value="第一梯次 07/06-07/10">第一梯次：07/06 (一) ～ 07/10 (五)</option>
+                                <option value="第二梯次 07/20-07/24">第二梯次：07/20 (一) ～ 07/24 (五)</option>
+                                <option value="第三梯次 08/03-08/07">第三梯次：08/03 (一) ～ 08/07 (五)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">選擇費用方案 <span class="text-red-500">*</span></label>
+                            <select id="plan-select" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-camp-orange focus:border-camp-orange outline-none transition">
+                                <option value="早鳥個人優惠價 ($6,800)">早鳥個人優惠價 ($6,800)</option>
+                                <option value="好友團報優惠價 ($6,500/人)">好友團報優惠價 ($6,500/人)</option>
+                                <option value="單人標準方案 ($7,800)">單人標準方案 ($7,800)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">家長聯絡姓名 <span class="text-red-500">*</span></label>
+                            <input type="text" required placeholder="例如：王大明 / 陳小姐" 
+                                   class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-camp-orange focus:border-camp-orange outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">聯絡手機號碼 <span class="text-red-500">*</span></label>
+                            <input type="tel" required placeholder="例如：0912-345-678" 
+                                   class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-camp-orange focus:border-camp-orange outline-none transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-2">飲食習慣與特殊注意事項（選填）</label>
+                        <textarea rows="3" placeholder="例如：蛋奶素、對蝦蟹過敏、團報同行好友姓名、T恤尺寸需求等" 
+                                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-camp-orange focus:border-camp-orange outline-none transition"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-camp-orange hover:bg-orange-600 text-white font-black text-lg py-4 rounded-xl shadow-lg hover:shadow-xl transition cursor-pointer">
+                        送出報名資料
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. 頁尾聯絡資訊 -->
+    <footer class="bg-camp-dark text-slate-300 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-700">
+                <div>
+                    <div class="flex items-center space-x-2 text-white font-black text-xl mb-3">
+                        <span>🏕️</span>
+                        <span>小小探險家夏令營</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        專為國小學童設計的體驗式學習營隊，陪伴孩子在安全、快樂的環境中探索世界。
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-3">營隊地點與交通</h4>
+                    <p class="text-sm text-slate-400">📍 桃園市中壢區中央西路一段 100 號 3 樓（近捷運老街溪站步行 5 分鐘）</p>
+                    <p class="text-sm text-slate-400 mt-1">🚗 門口設有家長臨時接送停車區</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-3">聯絡我們</h4>
+                    <p class="text-sm text-slate-400">📞 諮詢專線：(03) 425-8888</p>
+                    <p class="text-sm text-slate-400 mt-1">💬 LINE 官方帳號：@kidscamp2026</p>
+                    <p class="text-sm text-slate-400 mt-1">🕒 服務時間：週一至週六 09:00 - 18:00</p>
+                </div>
+            </div>
+            <div class="pt-8 text-center text-xs text-slate-500">
+                © 2026 小小探險家教育團隊 版權所有. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- 互動腳本 -->
+    <script>
+        // 手機版選單開關
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 點擊價格卡片時自動帶入對應方案
+        function selectPlan(planName) {
+            const planSelect = document.getElementById('plan-select');
+            planSelect.value = planName;
+        }
+
+        // 表單送出模擬
+        const form = document.getElementById('camp-form');
+        const successAlert = document.getElementById('success-alert');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            form.classList.add('hidden');
+            successAlert.classList.remove('hidden');
+            successAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+
+        function resetForm() {
+            form.reset();
+            successAlert.classList.add('hidden');
+            form.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
